@@ -1,0 +1,7 @@
+I want you to:
+
+Implement a real-time notification system so when an order status changes (e.g., pending → shipped → delivered), the user instantly sees the update on their dashboard without refreshing.
+
+Ensure this works efficiently even if we scale to 10,000+ concurrent users.
+
+Add an audit log of all order status changes 
